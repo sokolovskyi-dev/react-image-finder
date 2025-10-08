@@ -1,0 +1,17 @@
+import styled from 'styled-components';
+
+export const SearchButton = styled.button`
+  border: none;
+  background-color: #f9f9f9;
+  outline: none;
+  height: 40px;
+  cursor: pointer;
+`;
+
+export const Header = styled.header`
+  display: flex;
+  justify-content: center;
+  background-color: #007aff;
+  padding-top: 15px;
+  padding-bottom: 15px;
+`;
