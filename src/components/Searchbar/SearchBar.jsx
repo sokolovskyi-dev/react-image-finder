@@ -1,9 +1,9 @@
 import React from 'react';
-import { ToastContainer, toast } from 'react-toastify';
+import { toast } from 'react-toastify';
 import { CiSearch } from 'react-icons/ci';
-import { Formik, Form, Field, ErrorMessage } from 'formik';
+import { Formik, Form, Field } from 'formik';
 import styled from 'styled-components';
-import * as yup from 'yup';
+// import * as yup from 'yup';
 import { Header, SearchButton } from './SearchBar.styled';
 
 export const Input = styled(Field)`
@@ -11,7 +11,7 @@ export const Input = styled(Field)`
   background-color: #f9f9f9;
   height: 40px;
   outline: none;
-  width: 280px;
+  width: 200px;
   /* outline: 1px solid red; */
 `;
 export const SearchForm = styled(Form)`
@@ -19,16 +19,19 @@ export const SearchForm = styled(Form)`
   align-items: start;
 `;
 
-let schema = yup.object().shape({ search: yup.string().required() });
+// let schema = yup.object().shape({ search: yup.string().required() });
 
-const SearchBar = () => {
+const SearchBar = ({ onSubmit }) => {
+  const notify = message => toast.error(message);
+
   const handleSubmit = (values, actions) => {
-    console.log(values);
-    console.log(actions.setErrors());
+    if (!values.search) {
+      return notify('search is required field');
+    }
+
+    onSubmit(values);
     actions.resetForm();
   };
-
-  const notify = message => toast.error(message);
 
   return (
     <Header>
@@ -36,24 +39,15 @@ const SearchBar = () => {
         initialValues={{
           search: '',
         }}
-        validationSchema={schema}
+        // validationSchema={schema}
         onSubmit={handleSubmit}
       >
-        {({ errors, touched }) => (
-          <SearchForm>
-            <SearchButton type="submit">
-              <CiSearch />
-            </SearchButton>
-            <Input type="text" name="search" placeholder="Search..." />
-
-            <ToastContainer />
-            {/* <ErrorMessage name="search" render={msg => <div>{msg}</div>} /> */}
-            {/* <ErrorMessage name="search" /> */}
-            {errors.search && touched.search ? (
-              <div>{errors.search}</div>
-            ) : null}
-          </SearchForm>
-        )}
+        <SearchForm>
+          <SearchButton type="submit">
+            <CiSearch />
+          </SearchButton>
+          <Input type="text" name="search" placeholder="Search..." />
+        </SearchForm>
       </Formik>
     </Header>
   );

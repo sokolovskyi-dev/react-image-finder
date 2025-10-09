@@ -1,10 +1,22 @@
 import { Component } from 'react';
 import SearchBar from 'components/Searchbar/SearchBar';
+import { ToastContainer } from 'react-toastify';
+import ImageGallery from 'components/ImageGallery/ImageGallery';
 
 class App extends Component {
-  state = {};
+  state = { search: '', page: 1 };
+  onSubmit = search => {
+    this.setState(search);
+  };
   render() {
-    return <SearchBar />;
+    const { search, page } = this.state;
+    return (
+      <>
+        <ToastContainer />
+        <SearchBar onSubmit={this.onSubmit} />
+        <ImageGallery search={search} page={page} />
+      </>
+    );
   }
 }
 
