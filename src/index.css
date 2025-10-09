@@ -17,3 +17,54 @@ code {
 * {
   box-sizing: border-box;
 }
+
+/* .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+} */
+ul {
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+
+  @media (min-width: 768px) {
+    max-width: 720px; /* Ограничение ширины для планшетов */
+  }
+
+  @media (min-width: 1024px) {
+    max-width: 960px; /* Ширина для стандартных десктопов */
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 1200px; /* Расширяем контейнер для больших экранов */
+  }
+
+  @media (min-width: 1920px) {
+    max-width: 1400px; /* Ещё больше расширяем для ультрашироких экранов */
+  }
+}

@@ -22,11 +22,9 @@ export const SearchForm = styled(Form)`
 // let schema = yup.object().shape({ search: yup.string().required() });
 
 const SearchBar = ({ onSubmit }) => {
-  const notify = message => toast.error(message);
-
   const handleSubmit = (values, actions) => {
     if (!values.search) {
-      return notify('search is required field');
+      return toast.error('search is required field');
     }
 
     onSubmit(values);
