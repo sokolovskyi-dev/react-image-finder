@@ -2,9 +2,9 @@ import React from 'react';
 
 const ImageGalleryItem = ({ previewURL }) => {
   return (
-    <li>
-      <img src={previewURL} />
-    </li>
+    <ImageGalleryItem>
+      <img src={previewURL} alt="dog" />
+    </ImageGalleryItem>
   );
 };
 

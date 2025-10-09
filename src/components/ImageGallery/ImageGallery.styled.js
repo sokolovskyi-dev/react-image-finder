@@ -5,5 +5,5 @@ export const Gallery = styled.ul`
   gap: 20px;
 
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  padding: 20px;
+  margin-top: 20px;
 `;
