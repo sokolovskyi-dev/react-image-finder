@@ -44,7 +44,12 @@ const SearchBar = ({ onSubmit }) => {
           <SearchButton type="submit">
             <CiSearch />
           </SearchButton>
-          <Input type="text" name="search" placeholder="Search..." />
+          <Input
+            type="text"
+            name="search"
+            placeholder="Search images and photos..."
+            autoFocus
+          />
         </SearchForm>
       </Formik>
     </Header>

@@ -7,6 +7,11 @@ export const SearchButton = styled.button`
   outline: none;
   height: 40px;
   cursor: pointer;
+  /* transition: background-color 0.3s ease; */
+
+  /* &:hover {
+    background-color: #e5e5ea;
+  } */
 `;
 
 export const Header = styled.header`

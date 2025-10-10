@@ -1,10 +1,11 @@
 import React from 'react';
+import { GalleryItem } from './GalleryItem.styled';
 
-const ImageGalleryItem = ({ previewURL }) => {
+const ImageGalleryItem = ({ previewURL, largeImg, showModal }) => {
   return (
-    <ImageGalleryItem>
+    <GalleryItem onClick={() => showModal(largeImg)}>
       <img src={previewURL} alt="dog" />
-    </ImageGalleryItem>
+    </GalleryItem>
   );
 };
 
