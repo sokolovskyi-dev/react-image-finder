@@ -4,7 +4,7 @@ import { Component } from 'react';
 import { Gallery } from './ImageGallery.styled';
 import { toast } from 'react-toastify';
 import { FallingLines } from 'react-loader-spinner';
-import styled from 'styled-components';
+
 import ModalWindow from 'components/Modal/Modal';
 
 // export const Spinner = styled(FallingLines)`
