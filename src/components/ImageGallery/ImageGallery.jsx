@@ -93,7 +93,12 @@ class ImageGallery extends Component {
         </div>
 
         {isShowModal && (
-          <ModalWindow largeImg={selectedImage} onClose={this.closeModal} />
+          <ModalWindow
+            largeImg={selectedImage}
+            onClose={this.closeModal}
+            modalOpened={this.props.modalOpened}
+            modalClosed={this.props.modalClosed}
+          />
         )}
       </>
     );

@@ -17,6 +17,7 @@ export const Modal = styled.div`
   max-width: 90%;
   max-height: 90%;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
   animation: fadeIn 0.3s ease;
 
   @keyframes fadeIn {
