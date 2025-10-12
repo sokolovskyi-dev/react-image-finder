@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/react-image-finder/static/css/main.6475dd35.css",
-    "main.js": "/react-image-finder/static/js/main.71849f56.js",
+    "main.css": "/react-image-finder/static/css/main.3ae82127.css",
+    "main.js": "/react-image-finder/static/js/main.d5383676.js",
     "index.html": "/react-image-finder/index.html",
-    "main.6475dd35.css.map": "/react-image-finder/static/css/main.6475dd35.css.map",
-    "main.71849f56.js.map": "/react-image-finder/static/js/main.71849f56.js.map"
+    "main.3ae82127.css.map": "/react-image-finder/static/css/main.3ae82127.css.map",
+    "main.d5383676.js.map": "/react-image-finder/static/js/main.d5383676.js.map"
   },
   "entrypoints": [
-    "static/css/main.6475dd35.css",
-    "static/js/main.71849f56.js"
+    "static/css/main.3ae82127.css",
+    "static/js/main.d5383676.js"
   ]
 }
