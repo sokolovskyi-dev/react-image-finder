@@ -23,19 +23,12 @@ class App extends Component {
   }
 
   handleScroll = () => {
-    console.log(window.scrollY);
-
     if (window.scrollY >= 300) {
       this.setState({ showBackToTop: true });
     } else {
       this.setState({ showBackToTop: false });
     }
   };
-
-  hideToTopButton = () => {
-    this.setState({ showBackToTop: false });
-  };
-  showToTopButton = () => {};
 
   scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -50,7 +43,6 @@ class App extends Component {
   };
 
   onLoadMore = () => {
-    console.log('load more click');
     this.setState(prevState => ({
       page: prevState.page + 1,
     }));

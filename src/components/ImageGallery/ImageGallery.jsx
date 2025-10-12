@@ -7,10 +7,6 @@ import { FallingLines } from 'react-loader-spinner';
 
 import ModalWindow from 'components/Modal/Modal';
 
-// export const Spinner = styled(FallingLines)`
-//   margin: 0 auto;
-// `;
-
 class ImageGallery extends Component {
   state = {
     images: [],
@@ -18,10 +14,6 @@ class ImageGallery extends Component {
     isShowModal: false,
     selectedImage: null,
   };
-
-  // toggleLoadingStatus = () => {
-  //   this.setState(prevState => ({ isLoading: !prevState.isLoading }));
-  // };
 
   async componentDidUpdate(prevProps, prevState) {
     if (
@@ -34,16 +26,12 @@ class ImageGallery extends Component {
         const { search, page } = this.props;
         const response = await getImage(search, page);
         const newImages = response.hits;
-        console.log('🚀 ~ newImages:', newImages);
 
         if (newImages.length) {
           const imagesToUpdate =
             this.props.page === 1
               ? newImages
               : [...this.state.images, ...newImages];
-
-          // console.log(this.state.images);
-          // console.log(newImages);
 
           this.setState({ images: imagesToUpdate });
           this.props.onImagesUpdate(imagesToUpdate);
@@ -59,7 +47,6 @@ class ImageGallery extends Component {
 
   showModal = largeImg => {
     this.setState({ isShowModal: true, selectedImage: largeImg });
-    console.log('show');
   };
 
   closeModal = e => {

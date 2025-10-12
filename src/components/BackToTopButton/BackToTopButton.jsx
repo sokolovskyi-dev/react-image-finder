@@ -5,7 +5,7 @@ import { ToTopButton } from './BackToTopButton.styled';
 const BackToTopButton = ({ onClick }) => {
   return (
     <ToTopButton type="button" onClick={onClick}>
-      <FcCollapse />
+      <FcCollapse style={{ width: '100%' }} />
     </ToTopButton>
   );
 };
